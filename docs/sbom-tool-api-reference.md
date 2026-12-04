@@ -10,7 +10,6 @@ If you are migrating from version 3 of the API, please refer to the [API Version
 
 * A .NET project that can ingest packages from nuget.org.
 * Only projects that target .NET 8 or higher. This API currently provides no support for implementation of .NET Framework for the SBOM API.
-* Add the **SBOMToolsPublic** repository to the nuget.config.  Verify the project configuration by clicking the **'Connect to Feed'** button on the feed page [here](https://dev.azure.com/mseng/PipelineTools/_artifacts/feed/SBOMToolsPublic)
 
 ## Installation
 
